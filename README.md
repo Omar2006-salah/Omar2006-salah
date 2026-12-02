@@ -1,92 +1,25 @@
-<!-- ========================================================= -->
-<!--                    PROFILE README                         -->
-<!-- ========================================================= -->
-
 <div align="center">
 
-# 👋 Hi, I'm Omar Salah
+# Omar Salah Saah Ahmed Matar
 
-### Computer Science Student • .NET Backend Developer • Competitive Programmer
+**Computer Science Student · Competitive Programmer · Backend Engineer**
 
-</div>
-
----
-
-## 🧑‍💻 About Me
-
-- 🎓 Computer Science student passionate about **Software Engineering & Problem Solving**.
-- 💻 .NET Backend Developer focused on building clean and scalable backend systems.
-- ⚙️ Working mainly with **C#, ASP.NET Core Web API, Entity Framework Core, LINQ, and SQL Server**.
-- 🧠 Active **Competitive Programmer** on Codeforces.
-- 🔧 Currently improving my backend engineering skills while pushing my competitive programming level.
-- 🚀 My goal is to become a strong **Backend Engineer + Competitive Programmer**.
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,cs" />
-</p>
-
-### ⚙️ Backend & Frameworks
-
-<p>
-  <img src="https://skillicons.dev/icons?i=dotnet" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge&logo=.net&logoColor=white" />
-</p>
-
-### 🗄️ Database
-
-<p>
-  <img src="https://skillicons.dev/icons?i=sqlserver" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-</p>
-
-### 🔧 Tools & Environment
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github" />
-</p>
-
----
-
-## 🧠 Competitive Programming
-
-I actively practice **Data Structures, Algorithms, Problem Solving, and Competitive Programming**.
-
-<div align="center">
-
-### Codeforces
-
-<a href="https://codeforces.com/profile/">
-
-<img
-  src="https://codeforces-readme-stats.vercel.app/api/card?username=Omar_Matar"
-  alt="Codeforces Stats"
-/>
-
-</a>
+*Building strong algorithmic foundations and reliable backend systems, one problem at a time.*
 
 <br/>
 
-<a href="https://codeforces.com/profile/Omar_Matar">
-
-<img
-  src="https://codeforces-readme-stats.vercel.app/api/badge?username=Omar_Matar"
-  alt="Codeforces Rating"
-/>
-
-</a>
+[![Codeforces](https://img.shields.io/badge/Codeforces-Omar__Matar-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Omar_Matar)
+[![LeetCode](https://img.shields.io/badge/LeetCode-omar__2006-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/omar_2006)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-matar-44220031a/)
 
 </div>
+
+---
+
+## About
+
+Computer Science student at **Monufia University** (Faculty of Computers and Information), Egypt, graduating in 2028.
+
+I believe strong problem-solving is the foundation of great software engineering. I have practiced competitive programming consistently for months and have solved **2,000+ problems** across multiple problem-solving platforms (Codeforces, LeetCode, and others). My current focus is Enhance Competitive Programming skills, and building backend systems with Java and Spring.
+
+---
