@@ -2,7 +2,7 @@
 
 # Omar Salah Saah Ahmed Matar
 
-**Computer Science Student · Competitive Programmer **
+** Computer Science Student · Competitive Programmer **
 
 *Building strong algorithmic foundations and reliable backend systems, one problem at a time.*
 
